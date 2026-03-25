@@ -1,14 +1,31 @@
 {
-  "name": "gradient",
-  "private": true,
+  "name": "gradient-descent-visualizer",
+  "private": false,
   "version": "0.1.0",
   "type": "module",
+  "description": "A simple, interactive React component for visualizing Linear Regression and Loss Landscapes.",
+  "keywords": [
+    "react",
+    "linear-regression",
+    "visualization",
+    "gradient-descent",
+    "loss-landscape"
+  ],
+  "author": "",
+  "license": "MIT",
+  "homepage": "",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
   "main": "./dist/linear-regression-visualizer.umd.cjs",
   "module": "./dist/linear-regression-visualizer.js",
+  "types": "./dist/linear-regression-visualizer.d.ts",
   "exports": {
     ".": {
       "import": "./dist/linear-regression-visualizer.js",
-      "require": "./dist/linear-regression-visualizer.umd.cjs"
+      "require": "./dist/linear-regression-visualizer.umd.cjs",
+      "types": "./dist/linear-regression-visualizer.d.ts"
     }
   },
   "files": [
@@ -20,7 +37,7 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
-  "dependencies": {
+  "peerDependencies": {
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },
@@ -34,6 +51,8 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.4.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.57.0",
     "vite": "^8.0.1",
